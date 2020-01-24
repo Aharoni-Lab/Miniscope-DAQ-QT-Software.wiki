@@ -2,7 +2,13 @@ Welcome to the Miniscope-DAQ-QT-Software wiki!
 
 This Miniscope DAQ software is an upgrade and replacement to our previous DAQ software. It is written completely in QT, using C++ for the backend and QT Quick (QML and Java) for the front end. This software supports all current and previous Miniscopes but requires the most up-to-date version of the [Miniscope DAQ Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware).
 
-Make sure to click the "watch" and "Star" button up at the top right of this page to stay up-to-date with this project.
+## Features
+* User configuration files, using the human-readable JSON language, for fully configuring devices connected, data structure, settings, and experimental protocol.
+* Supports unlimited number of video streams (as long as your computer can handle it).
+* Multi-threaded video capture, processing, and data logging.
+* GPU accelerated visualization.
+
+**Make sure to click the "watch" and "Star" button up at the top right of this page to stay up-to-date with this project.**
 
 ## Setting up and running the software on your computer
 The DAQ software is being developed and compiled for Windows but should be rather easy to port to other operating systems as QT and OpenCV are cross platform. The documentation on this Wiki is currently for Windows use but we will work towards supporting other operating systems in the future. 
@@ -15,5 +21,7 @@ If you want to edit and/or compile the code yourself:
 3. Use QT Creator to load the the project.
 4. Edit the .pro file to correctly link to your OpenCV build.
 
-[[Usage]]
+## How to use the Miniscope DAQ Software
+
+
 [[Features Currently Under Development]]
