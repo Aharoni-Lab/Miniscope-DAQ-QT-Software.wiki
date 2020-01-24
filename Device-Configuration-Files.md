@@ -1,1 +1,1 @@
-D
+Device Configuration Files define how the software interacts with physical devices such as Minsicopes and behavior cameras. These files are written using JSON formatting and, while editable by the user, generally will not need to be changed unless adding new devices.
