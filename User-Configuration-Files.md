@@ -26,7 +26,9 @@ Devices holds the information of all the different data generating devices you w
 
 The Miniscope DAQ Software is designed to open up as many data streams as your User Configuration File requests. 
 
-**All Devices must have unique "deviceName"'s.**
+* All Devices must have a unique "deviceName".
+* "deviceType" must be a type defined in the [[Device Configuration Files]] in the deviceConfig folder. Some supported device types are "Miniscope_V4", "Miniscope_V4_BNO", Miniscope_V3". For a full list visit the [[Device Configuration Files]] page.
+* "deviceID" is the camera connection number that that specific device enumerates to on your computer. You will need to change this to find the correct video stream (starts at 0 and goes up to the number of cameras connected to your computer). Once found this number doesn't change.
 
 ### "miniscopes":
 
@@ -56,4 +58,20 @@ The specific entries in here will depend on which type of Miniscope you are defi
 
 ### "cameras":
 
-This is an array of JSON objects, with each object defining one camera connection.
+This is an array of JSON objects, with each object defining one camera connection. The structure of a "camera" device is similar to "miniscopes".
+An example webcam connection would look like this:
+
+```
+{
+    "deviceName": "BehavCam 0",
+    "deviceType": "WebCam",
+    "deviceID": 0,
+    "cameraCalibrationFileLocation": "",
+    "compressionOptions": ["MJPG","MJ2C","XVID","FFV1"],
+    "compression": "FFV1",
+    "framesPerFile": 1000,
+    "windowScale": 0.75,
+    "windowX": 800,
+    "windowY": 600
+}
+```
