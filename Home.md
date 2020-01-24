@@ -5,7 +5,7 @@ This Miniscope DAQ software is an upgrade and replacement to our previous DAQ so
 **Make sure to click the "watch" and "Star" button up at the top right of this page to stay up-to-date with this project.**
 
 ## Features
-* User configuration files, using the human-readable JSON language, for fully configuring devices connected, data structure, settings, and experimental protocol.
+* [[User configuration File]], using the human-readable JSON language, for fully configuring devices connected, data structure, settings, and experimental protocol.
 * Supports unlimited number of video streams (as long as your computer can handle it).
 * Multi-threaded video capture, processing, and data logging.
 * GPU accelerated visualization.
@@ -23,17 +23,17 @@ If you want to edit and/or compile the code yourself:
 
 ## How to use the Miniscope DAQ Software
 
-The software constructs the Graphical User Interface (GUI) and data streams based on the User Configuration file loaded into the program. This file defines everything from the experimenter name to which devices are connected to how data should be processed and saved. Below is an overview of how to use the software:
+The software constructs the Graphical User Interface (GUI) and data streams based on the [[User configuration File]] loaded into the program. This file defines everything from the experimenter name to which devices are connected to how data should be processed and saved. Below is an overview of how to use the software:
 
 ### Step 1: Run the .exe file in the folder you downloaded and unzipped from the [releases page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) of this repository.
 
-### Step 2: Select a User Configuration file
+### Step 2: Select a [[User configuration File]]
 
 ### Step 3: Select "Run"
 
 This will load the User Configuration file and let you know if there are any issues with it.
 
-### Step 4: The GUI and data connections will be created based on the loaded User Configuration file
+### Step 4: The GUI and data connections will be created based on the loaded [[User configuration File]]
 
 ### Step 5: Use the sliders and spinboxes to adjust the parameters of the video streams
 
