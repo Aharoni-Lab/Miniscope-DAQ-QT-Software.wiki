@@ -31,12 +31,20 @@ The software constructs the Graphical User Interface (GUI) and data streams base
 
 ### Step 3: Select "Run"
 
+This will load the User Configuration file and let you know if there are any issues with it.
+
 ### Step 4: The GUI and data connections will be created based on the loaded User Configuration file
 
 ### Step 5: Use the sliders and spinboxes to adjust the parameters of the video streams
 
-![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/led.png):
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/led.png): LED intensity
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/ewl.png): Focal plane
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/fps.png): Frame rate
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/gain.png): Gain
 
-![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/alpha.png): 
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/alpha.png): Upper level of displayed frame. Does not affect saved data.
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/beta.png): Lower level of displayed frame. Does not affect saved data.
+
+### Step 6: Click "Record" to begin recording. If the External Switch is checked, recording will begin and end based on the digital input to one of the SMA connections on the Miniscope DAQ Box.
 
 [[Features Currently Under Development]]
