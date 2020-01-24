@@ -27,6 +27,12 @@ The software constructs the Graphical User Interface (GUI) and data streams base
 
 ### Step 1: Run the .exe file in the folder you downloaded and unzipped from the [releases page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) of this repository.
 
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/gif/Open_Software.gif">
+</p>
+
+<br clear=all>
+
 ### Step 2: Select a [[User Configuration File|User Configuration Files]]
 
 ### Step 3: Select "Run"
