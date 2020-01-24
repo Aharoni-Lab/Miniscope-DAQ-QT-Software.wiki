@@ -34,10 +34,9 @@ This is an array of JSON objects, with each object defining one Miniscope connec
 
 The specific entries in here will depend on which type of Miniscope you are defining a connection to. We suggest modifying an example User Configuration File as these example files will list a full configuration for each type of Miniscope. For example, the code below is for a V4 Miniscope with on board head orientation sensing:
 
-`{
-
+```
+{
     "deviceName": "Miniscope 2",
-
     "deviceType": "Miniscope_V4_BNO",
     "imageRegistration": "Off",
     "streamHeadOrientation": true,
@@ -52,7 +51,8 @@ The specific entries in here will depend on which type of Miniscope you are defi
     "ewl": 50,
     "led0": 30,
     "frameRate": "30FPS"
-}`
+}
+```
 
 ### "cameras":
 
