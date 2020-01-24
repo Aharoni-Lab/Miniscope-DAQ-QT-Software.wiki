@@ -5,16 +5,53 @@ Below will outline the layout and construction of these files. While you can wri
 
 ## General Configuration Information
 
-## experiment
+* "researcherName": Your name goes here. It will be used to create the data folder structure and be saved in the recording's metadata.
+* "dataDirectory": The root folder where your data folder structure will be created.
+* "directoryStructure": This lists your preferred data folder structure. It is an array which can include "researcherName", "experimentName", "animalName", "date", and "time". The order of these entries in the array will define the folder structure.
+* "animalName": Put you animal name here. Will be saved in metadata and can also be used in your data folder structure.
+* "experimentName": You can name your experiment here. Used in metadata and folder structure.
+* "recordLengthinSeconds": Sets the length of recording. Leave this out or set as 0 if you do not want to limit your recording to a specific amount of time.
+
+## "experiment"
 
 This is currently a work in progress and not implemented with software
 
-## behaviorTracker
+## "behaviorTracker"
 
 This is currently a work in progress and not fully implemented yet. When finished, it will define specific experiment protocols so that the software can control a behavior experiment while recording neural and behavioral activity.
 
-## devices
+## "devices":
 
-### miniscopes
+Devices holds the information of all the different data generating devices you want to connect to and stream data from during your recording. Currently, devices is broken up into an array of "miniscopes" and an array of "cameras" (for recording behavior). As new devices get added to the Minsicope ecosystem, they will be added here.
 
-### cameras
+The Miniscope DAQ Software is designed to open up as many data streams as your User Configuration File requests. 
+
+**all Devices must have unique "deviceName"'s.**
+
+### "miniscopes":
+
+This is an array of JSON objects, with each object defining one Miniscope connection. 
+
+The specific entries in here will depend on which type of Miniscope you are defining a connection to. We suggest modifying an example User Configuration File as these example files will list a full configuration for each type of Miniscope. For example, the code below is for a V4 Miniscope with on board head orientation sensing:
+
+`{
+    "deviceName": "Miniscope 2",
+    "deviceType": "Miniscope_V4_BNO",
+    "imageRegistration": "Off",
+    "streamHeadOrientation": true,
+    "deviceID": 2,
+    "compressionOptions": ["MJPG","MJ2C","XVID","FFV1"],
+    "compression": "FFV1",
+    "framesPerFile": 1000,
+    "windowScale": 0.75,
+    "windowX": 800,
+    "windowY": 100,
+    "gain": "Low",
+    "ewl": 50,
+    "led0": 30,
+    "frameRate": "30FPS"
+}`
+
+### "cameras":
+
+This is an array of JSON objects, with each object defining one camera connection.
