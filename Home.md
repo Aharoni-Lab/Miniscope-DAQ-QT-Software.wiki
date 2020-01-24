@@ -46,6 +46,7 @@ This will load the User Configuration file and let you know if there are any iss
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/gain.png): Gain
 
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/alpha.png): Upper level of displayed frame. Does not affect saved data.
+
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/beta.png): Lower level of displayed frame. Does not affect saved data.
 
 ### Step 6: Click "Record" to begin recording. If the External Switch is checked, recording will begin and end based on the digital input to one of the SMA connections on the Miniscope DAQ Box.
