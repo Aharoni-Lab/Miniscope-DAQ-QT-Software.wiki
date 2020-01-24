@@ -2,18 +2,18 @@ Welcome to the Miniscope-DAQ-QT-Software wiki!
 
 This Miniscope DAQ software is an upgrade and replacement to our previous DAQ software. It is written completely in QT, using C++ for the backend and QT Quick (QML and Java) for the front end. This software supports all current and previous Miniscopes but requires the most up-to-date version of the [Miniscope DAQ Firmware](https://github.com/Aharoni-Lab/Miniscope-DAQ-Cypress-firmware).
 
+**Make sure to click the "watch" and "Star" button up at the top right of this page to stay up-to-date with this project.**
+
 ## Features
 * User configuration files, using the human-readable JSON language, for fully configuring devices connected, data structure, settings, and experimental protocol.
 * Supports unlimited number of video streams (as long as your computer can handle it).
 * Multi-threaded video capture, processing, and data logging.
 * GPU accelerated visualization.
 
-**Make sure to click the "watch" and "Star" button up at the top right of this page to stay up-to-date with this project.**
-
 ## Setting up and running the software on your computer
 The DAQ software is being developed and compiled for Windows but should be rather easy to port to other operating systems as QT and OpenCV are cross platform. The documentation on this Wiki is currently for Windows use but we will work towards supporting other operating systems in the future. 
 
-This repository holds both the up-to-date source code as well as compiled builds of the Minsicope DAQ software. To get the software running on your computer, visit the [release page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) of this repository and download the newest version of the software. Just unzip the compiled package to somewhere on your computer and run the .exe file located in the main directory. If you have any issues, please report them back to us using the [issues page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/issues).
+This repository holds both the up-to-date source code as well as compiled builds of the Minsicope DAQ software. To get the software running on your computer, visit the [releases page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) of this repository and download the newest version of the software. Just unzip the compiled package to somewhere on your computer and run the .exe file located in the main directory. If you have any issues, please report them back to us using the [issues page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/issues).
 
 If you want to edit and/or compile the code yourself:
 1. Fork, clone, or copy the repository to your local computer.
@@ -23,5 +23,20 @@ If you want to edit and/or compile the code yourself:
 
 ## How to use the Miniscope DAQ Software
 
+The software constructs the Graphical User Interface (GUI) and data streams based on the User Configuration file loaded into the program. This file defines everything from the experimenter name to which devices are connected to how data should be processed and saved. Below is an overview of how to use the software:
+
+### Step 1: Run the .exe file in the folder you downloaded and unzipped from the [releases page](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/releases) of this repository.
+
+### Step 2: Select a User Configuration file
+
+### Step 3: Select "Run"
+
+### Step 4: The GUI and data connections will be created based on the loaded User Configuration file
+
+### Step 5: Use the sliders and spinboxes to adjust the parameters of the video streams
+
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/led.png):
+
+![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/alpha.png): 
 
 [[Features Currently Under Development]]
