@@ -35,6 +35,10 @@ The software constructs the Graphical User Interface (GUI) and data streams base
 
 ### Step 2: Select a [[User Configuration File|User Configuration Files]]
 
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/gif/Select_UserConfig.gif">
+</p>
+
 ### Step 3: Select "Run"
 
 This will load the User Configuration file and let you know if there are any issues with it.
