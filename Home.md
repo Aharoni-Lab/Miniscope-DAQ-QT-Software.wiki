@@ -9,6 +9,7 @@ This Miniscope DAQ software is an upgrade and replacement to our previous DAQ so
 * Supports unlimited number of video streams (as long as your computer can handle it).
 * Multi-threaded video capture, processing, and data logging.
 * GPU accelerated visualization.
+* Head orientation display
 
 ## Setting up and running the software on your computer
 The DAQ software is being developed and compiled for Windows but should be rather easy to port to other operating systems as QT and OpenCV are cross platform. The documentation on this Wiki is currently for Windows use but we will work towards supporting other operating systems in the future. 
