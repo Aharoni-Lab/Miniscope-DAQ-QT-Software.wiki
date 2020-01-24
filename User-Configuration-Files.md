@@ -26,7 +26,7 @@ Devices holds the information of all the different data generating devices you w
 
 The Miniscope DAQ Software is designed to open up as many data streams as your User Configuration File requests. 
 
-**all Devices must have unique "deviceName"'s.**
+**All Devices must have unique "deviceName"'s.**
 
 ### "miniscopes":
 
@@ -35,7 +35,9 @@ This is an array of JSON objects, with each object defining one Miniscope connec
 The specific entries in here will depend on which type of Miniscope you are defining a connection to. We suggest modifying an example User Configuration File as these example files will list a full configuration for each type of Miniscope. For example, the code below is for a V4 Miniscope with on board head orientation sensing:
 
 `{
+
     "deviceName": "Miniscope 2",
+
     "deviceType": "Miniscope_V4_BNO",
     "imageRegistration": "Off",
     "streamHeadOrientation": true,
