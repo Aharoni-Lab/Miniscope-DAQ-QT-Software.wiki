@@ -3,5 +3,5 @@ This Miniscope DAQ Software is currently under active development. Its functiona
 Most of the features we are currently working on are listed below. If you have additional suggests please let us know.
 * Real-time image registration of Miniscope streams.
 * Behavior camera calibration with real-time, real-world object tracking for one to many cameras.
-* Real-time experiment control for many common behavioral assays.
-* GPU accelerated time trace display.
+* Real-time experiment control for common behavioral assays.
+* Port our GPU accelerated time trace display from Python.
