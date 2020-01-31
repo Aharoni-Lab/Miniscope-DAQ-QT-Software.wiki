@@ -50,6 +50,10 @@ This will load the User Configuration file and let you know if there are any iss
 
 ### Step 5: Use the sliders and spinboxes to adjust the parameters of the video streams
 
+<p align="center">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/gif/Miniscope_Window.gif">
+</p>
+
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/led.png): LED intensity
 
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/ewl.png): Focal plane
