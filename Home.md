@@ -37,7 +37,7 @@ The software constructs the Graphical User Interface (GUI) and data streams base
 <br clear=all>
 
 ### Step 2: Select a [[User Configuration File|User Configuration Files]]
-
+You can also drag and drop a user configuration file onto the window to load it.
 <p align="center">
   <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/gif/Select_UserConfig.gif">
 </p>
@@ -66,6 +66,6 @@ This will load the User Configuration file and let you know if there are any iss
 
 ![](https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/source/img/icon/beta.png): Lower level of displayed frame. Does not affect saved data.
 
-### Step 6: Click "Record" to begin recording. If the External Switch is checked, recording will begin and end based on the digital input to one of the SMA connections on the Miniscope DAQ Box.
+### Step 6: Click and hold "Record" to begin recording. If the External Switch is checked, recording will begin and end based on the digital input to one of the SMA connections on the Miniscope DAQ Box.
 
 [[Features Currently Under Development]]
