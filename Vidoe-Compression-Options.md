@@ -3,7 +3,7 @@ The Miniscope DAQ Software is capable of compressing video data as it is saved t
 The compression codecs available to you will depend on your operating system and which codec are installed on your computer. To get a list of the standard available codecs available on your specific computer, just run the Miniscope DAQ Software and a list of available codecs will show up in the main window:
 
 <p align="center">
-  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/gif/Example_Main_Window.PNG">
+  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software/blob/master/wikiImg/Example_Main_Window.PNG">
 </p>
 
 **It is important to note that some compression algorithms, especially lossless compression, may use significant CPU resources and your computer might not be able to keep up with the incoming video stream. If this happens, you will see the "bufferCount" in the top right of the video display window turn red as well as errors showing up in the software control panel. If this happens, it means you are throwing away data during your experiment and need to change codecs.**
