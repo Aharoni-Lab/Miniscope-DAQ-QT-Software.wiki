@@ -24,7 +24,7 @@ This is currently a work in progress and not fully implemented yet. When finishe
 
 Devices holds the information of all the different data generating devices you want to connect to and stream data from during your recording. Currently, devices is broken up into an array of "miniscopes" and an array of "cameras" (for recording behavior). As new devices get added to the Minsicope ecosystem, they will be added here.
 
-The Miniscope DAQ Software is designed to open up as many data streams as your User Configuration File requests. 
+The Miniscope DAQ Software is designed to open up as many data streams as your User Configuration File requests. For video devices, a video compression codec can be chosen. More information on supported codecs can be found on the [[Video Compression Options]] page.
 
 * All Devices must have a unique "deviceName".
 * "deviceType" must be a type defined in the [[Device Configuration Files]] in the deviceConfig folder. Some supported device types are "Miniscope_V4", "Miniscope_V4_BNO", Miniscope_V3". For a full list visit the [[Device Configuration Files]] page.
