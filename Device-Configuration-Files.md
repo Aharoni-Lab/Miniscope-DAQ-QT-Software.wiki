@@ -8,4 +8,5 @@ Device Configuration Files define how the software interacts with physical devic
 * "Miniscope_V3". This is the previously released, V3 Miniscope.
 
 ### Cameras
+* "MiniCAM". Custom Miniscope behavioral cameras.
 * "WebCam". Just a standard webcam.
